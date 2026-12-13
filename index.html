@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Моя визитка</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Мой Бренд</div>
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text">
+            <h1>Привет, я Ярослав</h1>
+            <p>Дизайнер</p>
+            <a href="#contacts" class="btn">Связаться со мной</a>
+        </div>
+		<div class="profile-photo placeholder-text">
+			Здесь должно быть<br>мое фото
+</div>
+    </header>
+
+    <section id="about" class="section">
+        <h2>Обо мне</h2>
+        <p>Здравствуйте! Я специалист в сфере дизайна. Мой подход к работе строится на глубоком погружении в задачу и максимальной отдаче. Я не делаю шаблонных решений: каждый проект для меня — это возможность показать свой уровень. Я умею слушать клиента и переводить его желания в качественный, современный и функциональный продукт. Моя главная мотивация — видеть искреннюю удовлетворенность заказчика и понимать, что я предоставил сервис высшего уровня. Обратившись ко мне однажды, в следующий раз у вас не будет сомнения в том, к кому обращаться.</p>
+    </section>
+
+    <section id="gallery" class="section">
+        <h2>Мои работы</h2>
+        <div class="grid-gallery">
+            <img src="work1.png" alt="Работа 1">
+            <img src="work2.png" alt="Лендинг бренда">
+            <img src="work3.png" alt="Дизайн IT-стартапа">
+        </div>
+    </section>
+
+    <section id="contacts" class="section">
+        <h2>Связаться со мной</h2>
+        <form id="contactForm" action="#" method="POST">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="email" name="email" placeholder="Ваш Email" required>
+            <textarea name="message" rows="4" placeholder="Ваше сообщение" required></textarea>
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Мой Бренд. Все права защищены.</p>
+            <div class="socials">
+                <a href="https://vk.com/squirolll" target="_blank"><i class="fab fa-vk"></i></a>
+                <a href="https://t.me/sqrlll" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://github.com/Astr1x-off" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-contacts">
+                <a href="tel:+79650313084">+7 (965) 031-30-84</a> | 
+                <a href="mailto:yarikol@icloud.com">yarikol@icloud.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
